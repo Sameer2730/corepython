@@ -1374,3 +1374,389 @@ for i in nums:
     if i==target:
         result.append(i)
 print(result)
+############################3
+arr=[1,2,3,4,5,6]
+target=6
+for i in range(len(arr)):
+    if arr[i]==target:
+        print("found at index",i)
+#######
+numbers=[12,45,67,89,23]
+target=45
+for i in range(len(numbers)):
+    if numbers[i]==target:
+        print("found at index",i)
+        break
+#######################
+numbers=[5,15,25,35,45,55]
+target=45
+for i in range(len(numbers)):
+    if numbers[i]==target:
+        print("found insex at",i)
+#############
+numbers=[10,20,30,40,50]
+search=30
+found=False
+for i in numbers:
+    if i==search:
+        found=True
+        break
+if found:
+    print(search,"found")
+else:
+    print(search,"not found")
+###########################3
+name="python"
+search="h"
+found=False
+for ch in name:
+    if ch==search:
+        found=True
+        break
+if found:
+    print(search,"found")
+else:
+    print(search,"not found")
+##########
+name="python"
+search="o"
+found=False
+for ch in name:
+    if ch==search:
+        found=True
+if found:
+    print("character found")
+else:
+    print("character not found")
+#####3
+name="programming"
+search="m"
+count=0
+for ch in name:
+    if ch==search:
+        count+=1
+print(count)
+#################3
+name="python is easy to learn"
+search="easy"
+found=False
+for word in name.split():
+    if word==search:
+        found=True
+        break
+if found:
+    print(search,"word found")
+else:
+    print(search,"word not found")
+##########################################
+name="i love python programming"
+search="programming"
+found=False
+for word in name.split():
+    if word==search:
+        found=True
+        break
+if found:
+    print(search,"found")
+else:
+    print(search,"not found")
+####################################3
+name="i love python and i love python programming and i like python programming"
+freq={}
+for word in name.split():
+    if word in freq:
+        freq[word]+=1
+    else:
+        freq[word]=1
+print(freq)
+#############################################3
+# name="python is easy and python is powerfull"
+# search="python"
+# count=0
+# found=False
+# for word in name.split():
+#     if word==search:
+#         found=True
+#         count+=1
+# print(count)
+# #################
+# sentences="i like apple juice"
+# search="apple"
+# found=False
+# for word in sentences.split():
+#     if word==search:
+#         found=True
+# if found:
+#     print(search,"found")
+# else:
+#     print(search,"not found")
+# ##################################3333
+# numbers=[5,12,8,25,40]
+# search=25
+# found=False
+# for i in numbers:
+#     if i==search:
+#         found=True
+# if found:
+#     print(search,"found")
+# else:
+#     print(search,"not found")
+# ##################################3
+# numbers=[5,12,8,25,40]
+# search=40
+# for i in numbers:
+#     if i==search:
+#         print("found",i)
+#         break
+# ###################################3
+# numbers=[10,20,30,20,40,20]
+# searcch=20
+# found=False
+# for i in range(len(numbers)):
+#     if numbers[i]==search:
+#         print("first occurance index=",i)
+#         found=True
+#         break
+# if found==False:
+#     print("elements not found")
+# ############3
+# numbers=[10,20,30,20,40,20,50,20]
+# search=20
+# count=0
+# for i in range(len(number)):
+#     if numbers[i]==search:
+#         count+=1
+#         if count==1:
+#             print("first occurance index=",i)
+#             break
+# numbers=[10,20,30,20,40,20,50,20]
+# search=20
+# count=0
+# for i in range(len(numbers)):
+#     if numbers[i]==search:
+#         count+=1
+#     if count==2:
+#         print("second occurance index=",i)
+#         break
+######################################3
+
+    # print("occurance not found")
+
+############################
+# numbers=[10,20,30,20,40,20]
+# search=20
+# index=-1
+# for i in range(len(numbers)):
+#     if numbers[i]==search:
+#         index=i
+# if index!=-1:
+#     print("last occurance index=",index)
+# else:
+#     print("element not found")
+##########################333
+# arr=[2,4,8,16,None,64]
+# for i in range(len(arr)):
+#     if arr[i] is None:
+#         arr[i]=arr[i-1]*2
+# print(arr)
+# ####################################
+# arr=[4,5,1,2,1,4]
+# seen={}
+# for i in arr:
+#     if i in seen:
+#         print("first repeating:",i)
+#         break
+#     seen[i]=1
+# ##########
+# arr=[1,2,4,5]
+# result={}
+# for i in arr:
+#     result[i]=1
+# for i in range(1,6):
+#     if i not in result:
+#         print("missing",i)
+########
+arr=[5,2,9,1,6]
+arr.sort()
+print(arr)
+#############
+arr=[5,2,9,1,6]
+arr.sort(reverse=True)
+print(arr)
+#############################333
+arr=[5,2,9,1]
+arr.sort()
+print(arr)
+####################
+# arr=[5,2,9,1]
+# for i in range(len(arr)):
+#     for j in range()
+##########################################3
+# DICTIONARIES
+student={"name":"sameer","age":20,}
+print(student.get("name"))
+
+#####################
+students={"name":"sameer","age":20,"goal":"softwaredeveloper"}
+print(students.get("goal"))
+###########################
+student={"name":"sameer","city":"machilipatnam","studying":"btechfinalyear"}
+print(student.get("city"))
+#####################3
+students={"name":"sameer","age":20}
+print(students["name"])
+#########2)keys
+student={"name":"sameer","age":20,"marks":83}
+print(student.keys())
+################
+students={"name":"sameer","age":20,"marks":90}
+print(students.values())
+###################
+students={"name":"sameer","age":20,"marks":20}
+for i,j in students.items():
+    print(i,j)
+##############################3
+students={"name":"sameer","age":20,"marks":20,"city":"machilipatnam"}
+for k,v in students.items():
+    print(k,v)
+################3
+student={"name":"sameer","clg":"sri vasavi institute of engineering and technology"}
+student.update({"age":20})
+student.update({"class":16})
+student.update({"section":"aiml"})
+student.update({"name":"prashanth"})
+print(student)
+###########################################33
+student={"name":"sameer","age":20,"section":"aiml"}
+print(student.pop("name"))
+print(student)
+#################
+dict_nary={"a":10,"b":20,"c":30}
+result=dict_nary.pop("a")
+print(result)
+print(dict_nary)
+###############
+marks={"english":95,"hindi":80,"maths":70}
+result=marks.pop("hindi")
+print(result)
+print(marks)
+################3
+dict={"x":1,"y":2,"z":3}
+print(dict.pop("y"))
+print(dict)
+############
+name={"name":"sameer","age":20,"marks":80}
+result=name.popitem()
+print(result)
+print(name)
+#############3
+name={"name":"sameer","age":20}
+name.clear()
+print(name)
+#####################33
+name={"name":"sameer","age":20,"marks":30}
+print(len(name))
+#############
+name={"name":"sameer","age":20,"marks":30}
+b=name.copy()
+print(b)
+####################333
+a={"a":1}
+b=a.copy()
+print(b)
+##############3
+student={"name":"sameer"}
+backup=student.copy()
+print(backup)
+
+
+
+#################################################################3333
+#######################################################################
+print("#############################################################################################################")
+print("#############################################################################################################")
+print("#############################################################################################################")
+print("#############################################################################################################")
+print("#############################################################################################################")
+print("#############################################################################################################")
+print("#############################################################################################################")
+# OOPS CONCEPTS START
+class car:
+    pass
+c1=car()
+c2=car()
+c3=car()
+c4=car()
+print(c1)
+print(c2)
+print(c3)
+print(c4)
+
+#############################333
+class student:
+    def __init__(self):
+        print("student created")
+s1=student()
+s2=student()
+s3=student()
+s4=student()
+s5=student()
+s6=student()
+###############
+class student:
+    def __init__(self,name):
+        self.name=name
+student("sameer")
+######################################
+class student:
+    def __init__(self,name):
+        self.name=name
+s1=student("sameer")
+s2=student("rahul")
+print(s1.name)
+print(s2.name)
+###################333
+class student:
+    def __init__(self,name):
+        self.name=name
+s1=student("sameer")
+s2=student("rahul")
+print(s1)
+print(s2)
+####################333
+class student:
+    def __init__(self,name):
+        print("self:",self)
+        self.name=name
+s1=student("sameer")
+######################3
+class student:
+    def __init__(self,name):
+        self.name=name
+    def show(self):
+        print("name:",self.name)
+s1=student("sameer")
+s2=student("rahul")
+s1.show()
+s2.show()
+############
+class student:
+    def __init__(self,name):
+        self.name=name
+    def show(self):
+        print("name",self.name)
+s1=student("sameer")
+s2=student("rahul")
+s1.show()
+s2.show()
+############################################3
+class bankaccount:
+    def __init__(self,name,balance):
+        self.name=name
+        self.balance=balance
+    def show(self):
+        print(self.name,self.balance)
+s1=bankaccount("sameer",1000)
+s2=bankaccount("rahul",500)
+s1.show()
+s2.show()
